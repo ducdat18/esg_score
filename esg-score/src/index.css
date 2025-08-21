@@ -1,0 +1,9 @@
+@import 'tailwindcss';
+
+.hero-gradient {
+  background: linear-gradient(135deg, #ffffff 0%, #fee2e2 100%);
+}
+
+.esg-card {
+  @apply bg-white rounded-lg shadow-lg border border-gray-100;
+}
